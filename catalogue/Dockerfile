@@ -1,6 +1,6 @@
 FROM node:26-alpine3.24 AS builder
 WORKDIR /app
-COPY .*js ./
+COPY *.js ./
 COPY package.json ./
 RUN npm install
 
