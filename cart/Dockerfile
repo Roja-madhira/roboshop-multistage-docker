@@ -14,5 +14,5 @@ ENV REDIS_HOST=redis \
     CATALOGUE_HOST=catalogue \
     CATALOGUE_PORT=8080
 EXPOSE 8080
-USER roboshop
+USER cart
 CMD ["node", "server.js"]

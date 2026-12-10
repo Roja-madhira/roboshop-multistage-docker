@@ -11,5 +11,5 @@ RUN addgroup -S roboshop && adduser -S catalogue -G roboshop && \
 COPY --from=builder /app /app
 ENV MONGO_URL="mongodb://mongodb:27017/catalogue"
 EXPOSE 8080
-USER roboshop
+USER catalogue
 CMD ["node", "server.js"]
